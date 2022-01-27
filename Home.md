@@ -9,3 +9,5 @@ Welcome to the dummy-appp wiki!<br>
 # 〇定例会議
 毎週（月）13:00～14:00　進捗会議<br>
 毎週（金）17:00～17:30　振り返り
+
+![room](https://github.com/hotogayato/dummy-appp/blob/main/room.jpg)
