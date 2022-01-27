@@ -10,3 +10,4 @@ Welcome to the dummy-appp wiki!
 毎週（月）13:00～14:00　進捗会議
 毎週（金）17:00～17:30　振り返り
 
+![](room.jpg)
